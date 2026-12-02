@@ -52,7 +52,7 @@ deploy-devel:
     - build-noarch
   script:
     - cp -Rf dist/* /conda-devel/
-    - flock /conda-devel/.reindex.lock -c "conda index /conda-devel/ --channeldata"
+    - flock /conda-devel/.reindex.lock -c "conda index /conda-devel/ --channeldata --threads 1"
   tags:
     - conda
     - linux
@@ -73,7 +73,7 @@ deploy-stable:
     - build-noarch
   script:
     - cp -Rf dist/* /conda/
-    - flock /conda/.reindex.lock -c "conda index /conda/ --channeldata"
+    - flock /conda/.reindex.lock -c "conda index /conda/ --channeldata --threads 1"
   tags:
     - conda
     - linux
