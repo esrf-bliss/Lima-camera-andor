@@ -44,7 +44,7 @@ from tango import AttrWriteType, DevState
 from tango.server import Device, attribute, command, device_property
 
 from lima import core
-from Lima import Andor as AndorAcq
+from lima import andor as AndorAcq
 from lima.server import AttrHelper
 
 
